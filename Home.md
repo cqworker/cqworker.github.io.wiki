@@ -14,6 +14,5 @@ I'll do some tests here for use github better
 - [ ] Lnsights 报表统计
 - [ ] releases 释出版本
 - [ ] Actions 自动部署
-- [x] Sponsor 显示赞助商按钮
-- [ ] Sponsor 设置分支保护
+- [x] Sponsor 赞助商 可以显示此项目的金主.目前金主身份需要申请
 - [ ] 团队管理
