@@ -10,7 +10,7 @@ I'll do some tests here for use github better
 - [x] 使用issues帮助作者发现和解决问题
 - [x] Projects 管理项目中的待办
 - [ ] Pull requests 拉取请求,接受其他人的建议
-- [ ] Security 权限管理
+- [ ] Security Alerts 安全报警:帮助修复漏洞
 - [ ] Lnsights 报表统计
 - [ ] releases 释出版本
 - [ ] Actions 自动部署
