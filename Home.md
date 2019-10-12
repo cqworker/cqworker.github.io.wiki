@@ -12,7 +12,7 @@ I'll do some tests here for use github better
 - [x] Pull requests 拉取请求,接受其他人(fork本项目变更后提交合并请求)的建议
 - [ ] Security Alerts 安全报警:帮助修复漏洞
 - [x] Lnsights 统计 查看开发者的行为
-- [ ] releases 释出版本
+- [x] releases 释出版本,tag 打包当前源代码为zip和tar
 - [x] Actions 自动部署:参考gitlib ci
 - [x] Sponsor 赞助商 可以显示此项目的金主.目前金主身份需要申请
 - [ ] 团队管理
