@@ -7,7 +7,11 @@ I'll do some tests here for use github better
 # 目标
 - [x] 搭建静态网页
 - [x] 使用wiki介绍项目
-- [x] 使用issues帮助发现和解决问题
+- [x] 使用issues帮助作者发现和解决问题
+- [x] Projects 管理项目中的待办
+- [ ] Pull requests 拉取请求,接受其他人的建议
+- [ ] Security 权限管理
+- [ ] Lnsights 报表统计
 - [ ] releases 释出版本
-- [ ] 团队管理,设置权限
-- [ ] 使用自动部署
+- [ ] Actions 自动部署
+- [ ] 团队管理
