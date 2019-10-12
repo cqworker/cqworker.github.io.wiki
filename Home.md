@@ -6,7 +6,8 @@ I'll do some tests here for use github better
 
 # 目标
 - [x] 搭建静态网页
-- [ ] 使用wiki介绍项目
-- [ ] 使用issues帮助发现和解决问题
+- [x] 使用wiki介绍项目
+- [x] 使用issues帮助发现和解决问题
+- [ ] releases 释出版本
 - [ ] 团队管理,设置权限
 - [ ] 使用自动部署
