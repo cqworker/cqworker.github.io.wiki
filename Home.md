@@ -14,4 +14,6 @@ I'll do some tests here for use github better
 - [ ] Lnsights 报表统计
 - [ ] releases 释出版本
 - [ ] Actions 自动部署
+- [x] Sponsor 显示赞助商按钮
+- [ ] Sponsor 设置分支保护
 - [ ] 团队管理
